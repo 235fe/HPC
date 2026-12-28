@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript."
+title: "Imagine When It Matters: Budgeted Predictive Correction for Robust World-Action Models"
+type: article
+authors:
+  - family-names: Dang
+    given-names: Jisheng
+  - family-names: Tian
+    given-names: Jiachang
+  - family-names: Tang
+    given-names: Jiahui
+  - family-names: Ma
+    given-names: Qiangqiang
+  - family-names: Lin
+    given-names: Ronghao
+  - family-names: Wang
+    given-names: Bimei
+  - family-names: Zhao
+    given-names: Jingwen
+  - family-names: Peng
+    given-names: Hong
+  - family-names: Zheng
+    given-names: Wei-Shi
+  - family-names: Hu
+    given-names: Bin
+  - family-names: Tian
+    given-names: Qi
